@@ -901,8 +901,8 @@
           <select class="form-control" id="pairFilter" onchange="renderTradeTable()" style="padding:8px 32px 8px 12px;font-size:0.82rem;">
             <option value="">All Pairs</option>
             <option>EURUSD</option><option>GBPUSD</option><option>USDJPY</option>
-            <option>GBPJPY</option><option>AUDUSD</option><option>USDCAD</option>
-            <option>XAUUSD</option><option>USDCHF</option><option>NZDUSD</option>
+            <option>GBPJPY</option><option>US100</option><option>USDCAD</option>
+            <option>XAUUSD</option><option>GER40</option><option>US500</option>
           </select>
         </div>
       </div>
@@ -1238,8 +1238,8 @@
         <div class="select-wrapper">
           <select class="form-control" id="t-pair">
             <option>EURUSD</option><option>GBPUSD</option><option>USDJPY</option>
-            <option>GBPJPY</option><option>AUDUSD</option><option>USDCAD</option>
-            <option>XAUUSD</option><option>USDCHF</option><option>NZDUSD</option>
+            <option>GBPJPY</option><option>US100</option><option>USDCAD</option>
+            <option>XAUUSD</option><option>GER40</option><option>US500</option>
             <option>EURJPY</option><option>EURGBP</option><option>USOIL</option>
           </select>
         </div>
@@ -1473,7 +1473,7 @@ let monthlyReviews = JSON.parse(localStorage.getItem('monthlyReviews') || '{}');
 let activeFilter = 'all';
 let editingTradeId = null;
 
-const PAIRS = ['EURUSD','GBPUSD','USDJPY','GBPJPY','AUDUSD','USDCAD','XAUUSD','USDCHF','NZDUSD','EURJPY','EURGBP','USOIL'];
+const PAIRS = ['EURUSD','GBPUSD','USDJPY','GBPJPY','US100','USDCAD','XAUUSD','GER40','US500','EURJPY','EURGBP','USOIL'];
 
 // ─── DATE ───
 function updateDate() {
